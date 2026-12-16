@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>For You 💖</title>
+  <meta name="description" content="Something I made from my heart, just for you. 💌" />
+  <meta name="theme-color" content="#ff8fb7" />
+
+  <!-- Open Graph: makes the link look nice on WhatsApp / Instagram -->
+  <meta property="og:title" content="For You 💖" />
+  <meta property="og:description" content="Something I made from my heart, just for you. 💌" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+
+  <!-- Background particles + confetti layers -->
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div id="cursor" aria-hidden="true">💗</div>
+
+  <!-- 1. INTRO -->
+  <div id="intro">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="intro-inner">
+      <div class="intro-stitch" id="introStitch">💙🐨</div>
+      <h1 class="script" id="introTitle"></h1>
+      <p id="introSub"></p>
+      <button id="openBtn" class="btn glow pulse"></button>
+    </div>
+  </div>
+
+  <button id="musicBtn" class="music-btn" aria-label="Play or pause music" hidden>🎵</button>
+
+  <main id="main">
+
+    <!-- 2. SORRY -->
+    <section id="sorry" class="section">
+      <h2 class="script reveal" id="sorryTitle"></h2>
+      <div class="card glass reveal">
+        <p id="sorryText" class="typewriter" aria-live="polite"></p>
+        <span class="caret" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- 3. WHAT I REALIZED -->
+    <section id="realize" class="section">
+      <h2 class="script reveal" id="realizeTitle"></h2>
+      <p class="hint reveal">Tap a card 💗</p>
+      <div class="flip-grid" id="realizeGrid"></div>
+    </section>
+
+    <!-- 4. JOURNEY -->
+    <section id="journey" class="section">
+      <h2 class="script reveal" id="journeyTitle"></h2>
+      <div class="timeline" id="timeline"></div>
+      <div class="counter glass reveal">
+        <p class="counter-label" id="counterLabel"></p>
+        <div class="counter-row" id="counterRow">
+          <div><b id="cDays">0</b><span>days</span></div>
+          <div><b id="cHours">0</b><span>hours</span></div>
+          <div><b id="cMins">0</b><span>mins</span></div>
+          <div><b id="cSecs">0</b><span>secs</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. THE HARD PART, TOGETHER -->
+    <section id="hard" class="section">
+      <h2 class="script reveal" id="hardTitle"></h2>
+      <div class="card glass reveal"><p id="hardText"></p></div>
+
+      <div class="stitch-hug reveal">
+        <button id="hugBtn" class="hug" aria-label="Stitch hug">
+          <span class="hug-face" id="hugFace">💙🐨</span>
+        </button>
+        <p id="hugText" class="hint"></p>
+      </div>
+
+      <ul class="promises" id="promises"></ul>
+    </section>
+
+    <!-- 6. WE MADE IT -->
+    <section id="madeit" class="section">
+      <h2 class="script reveal" id="madeTitle"></h2>
+      <div class="levelup reveal">
+        <span class="lvl" id="lvlFrom"></span>
+        <span class="arrow">➜</span>
+        <span class="lvl big" id="lvlTo"></span>
+      </div>
+      <p class="card glass reveal" id="madeText"></p>
+    </section>
+
+    <!-- 7. FORGIVENESS -->
+    <section id="forgive" class="section">
+      <h2 class="script reveal" id="forgiveTitle"></h2>
+      <div class="forgive-box" id="forgiveBox">
+        <button id="yesBtn" class="btn glow big-btn"></button>
+        <button id="noBtn" class="btn ghost"></button>
+      </div>
+      <div class="card glass final-msg" id="finalMsg" hidden>
+        <p id="finalText"></p>
+      </div>
+    </section>
+
+    <!-- 8. FOREVER -->
+    <section id="forever" class="section">
+      <h2 class="script reveal" id="foreverTitle"></h2>
+      <div class="letter reveal">
+        <div class="seal">💌</div>
+        <div id="letterText"></div>
+        <p class="sign script" id="letterSign"></p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p id="footCounter"></p>
+      <p id="footMade"></p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
